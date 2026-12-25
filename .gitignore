@@ -1,0 +1,15 @@
+# Verilator build & simulation outputs
+obj_dir/
+*.vcd
+*.fst
+*.ghw
+*.wlf
+
+# Editor swap and backup files
+*.swp
+*.swo
+*~
+
+# OS metadata
+.DS_Store
+Thumbs.db

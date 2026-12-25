@@ -1,0 +1,31 @@
+parameter           | value
+
+data width          | 8 bit
+fifo depth          | 8 words
+address width	    | 3 bits
+pointer width       | 4 bits
+write clock period  | 10 ns
+Read clock period   | 14 ns
+
+pointer encoding    | binary and gray code
+
+
+
+
+
+// Testbench generates two independent clock signals.
+ 
+the write clock has a period of 10ns , while read clock has a period of 14ns.
+
+The testbench performs the following operations;
+
+1. Generates independent read and write clocks.
+2. Applies reset to the FIFO.
+3. Writes eight data words into the FIFO. 
+4. Checks the full flags.
+5. Reads the stored data words.
+6. Compares received data with expected data.
+7. Check the empty flag.
+8. Display PASS and FAIL counts.
+
+
